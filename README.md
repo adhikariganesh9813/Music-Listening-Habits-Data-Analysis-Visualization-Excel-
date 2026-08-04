@@ -1,4 +1,4 @@
-# Data-Project-1
+# Music Listening Habits Data Analysis & Visualization (Excel) -DP1
 Data analysis/ Vizualization - Excel 
 
 In this project, I collected survey data about people’s music-listening habits and organized it into a structured dataset. I created several pivot tables to summarize key information such as listening frequency, music genre preference, device usage, spending amounts, and regional or gender differences. I also designed multiple charts—including bar charts and horizontal charts—to visually present results like online vs. downloading preferences, favorite music genres, mood-freshness responses, and interest in live concerts. These visualizations helped make the data easier to understand and interpret. Overall, the project involved cleaning the data, building pivot tables, generating insightful charts, and presenting the findings in a clear and visual format.
